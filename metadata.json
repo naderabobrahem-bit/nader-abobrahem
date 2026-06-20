@@ -1,0 +1,6 @@
+{
+  "name": "معدل الصور - Photo Editor",
+  "description": "تطبيق ويب متكامل لتعديل وتحسين الصور بأدوات حديثة وتأثيرات ذكية تدعم الأندرويد والهواتف الذكية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
